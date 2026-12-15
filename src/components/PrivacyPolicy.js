@@ -5,12 +5,12 @@ const privacySections = [
   {
     number: "01",
     title: "Information We Collect",
-    text: "When you contact CitySky Cabs or request a cab booking, we may collect information such as your name, mobile number, email address, pickup location, destination, travel date, vehicle preference, passenger details, and other information required to arrange your journey.",
+    text: "When you contact CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) or request a cab booking, we may collect information such as your name, mobile number, email address, pickup location, destination, travel date, vehicle preference, passenger details, and other information required to arrange your journey.",
   },
   {
     number: "02",
     title: "Booking Information",
-    text: "The information provided during booking helps CitySky Cabs understand your travel requirements and arrange the appropriate vehicle and driver. Customers are requested to provide correct and updated information to avoid difficulties during the journey.",
+    text: "The information provided during booking helps CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) understand your travel requirements and arrange the appropriate vehicle and driver. Customers are requested to provide correct and updated information to avoid difficulties during the journey.",
   },
   {
     number: "03",
@@ -20,12 +20,12 @@ const privacySections = [
   {
     number: "04",
     title: "Communication With Customers",
-    text: "CitySky Cabs may contact customers through phone calls, WhatsApp, SMS, or email regarding their enquiry or confirmed booking. Communication may include booking confirmation, pickup details, driver information, payment updates, travel changes, and other service-related information.",
+    text: "CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) may contact customers through phone calls, WhatsApp, SMS, or email regarding their enquiry or confirmed booking. Communication may include booking confirmation, pickup details, driver information, payment updates, travel changes, and other service-related information.",
   },
   {
     number: "05",
     title: "Payment Information",
-    text: "If online payment facilities are available, transactions may be processed through external payment gateways, banking platforms, or other authorized payment providers. CitySky Cabs does not intentionally store confidential payment credentials such as card PINs, CVV numbers, passwords, or banking login details.",
+    text: "If online payment facilities are available, transactions may be processed through external payment gateways, banking platforms, or other authorized payment providers. CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) does not intentionally store confidential payment credentials such as card PINs, CVV numbers, passwords, or banking login details.",
   },
   {
     number: "06",
@@ -40,7 +40,7 @@ const privacySections = [
   {
     number: "08",
     title: "Protection of Personal Information",
-    text: "CitySky Cabs takes reasonable measures to protect customer information against unauthorized access, misuse, alteration, or disclosure. However, no online communication or electronic storage system can guarantee complete security.",
+    text: "CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) takes reasonable measures to protect customer information against unauthorized access, misuse, alteration, or disclosure. However, no online communication or electronic storage system can guarantee complete security.",
   },
   {
     number: "09",
@@ -55,12 +55,12 @@ const privacySections = [
   {
     number: "11",
     title: "Customer Rights & Choices",
-    text: "Customers may contact CitySky Cabs regarding personal information they have provided. Where applicable, customers may request correction of inaccurate information or ask questions regarding the handling and use of their information.",
+    text: "Customers may contact CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) regarding personal information they have provided. Where applicable, customers may request correction of inaccurate information or ask questions regarding the handling and use of their information.",
   },
   {
     number: "12",
     title: "Policy Updates",
-    text: "CitySky Cabs may update this Privacy Policy when required due to changes in services, technology, website functionality, business practices, or applicable regulations. Updated information will be published on this page.",
+    text: "CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) may update this Privacy Policy when required due to changes in services, technology, website functionality, business practices, or applicable regulations. Updated information will be published on this page.",
   },
 ];
 
@@ -109,29 +109,7 @@ const PrivacyPolicy = () => {
       </div>
     </div>
 
-      {/* Hero Section */}
-      {/* <section className="privacy-hero">
-        <div className="container">
-          <div className="privacy-hero-content">
-            <span className="privacy-label">CITYSKY CABS</span>
-
-            <h1>Privacy Policy</h1>
-
-            <p>
-              Your privacy matters to us. Learn how CitySky Cabs collects,
-              uses, protects, and manages customer information while providing
-              cab and transportation services.
-            </p>
-
-            <div className="privacy-hero-badges">
-              <span>Private</span>
-              <span>Secure</span>
-              <span>Transparent</span>
-            </div>
-          </div>
-        </div>
-      </section> */}
-
+  
       {/* Intro */}
       <section className="privacy-intro">
         <div className="container">
@@ -146,7 +124,7 @@ const PrivacyPolicy = () => {
                 </h2>
 
                 <p>
-                  CitySky Cabs respects the privacy of customers and visitors
+                  CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) respects the privacy of customers and visitors
                   using our website and transportation services. This policy
                   explains the type of information that may be collected when
                   you enquire about or book a cab and how that information may
@@ -172,7 +150,7 @@ const PrivacyPolicy = () => {
 
                 <p>
                   We take reasonable steps to protect information shared with
-                  CitySky Cabs during your booking and enquiry process.
+                  CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) during your booking and enquiry process.
                 </p>
 
                 <div className="privacy-mini-row">
@@ -206,7 +184,7 @@ const PrivacyPolicy = () => {
 
             <p>
               The following sections explain the general information practices
-              followed by CitySky Cabs while handling customer enquiries and
+              followed by CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) while handling customer enquiries and
               transportation bookings.
             </p>
           </div>
@@ -248,7 +226,7 @@ const PrivacyPolicy = () => {
                   alt="CitySky Cabs Privacy Policy"
                 />
                 <div className="image-caption">
-                  <strong>CitySky Cabs</strong>
+                  <strong>CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs)</strong>
                   <span>Safe • Reliable • Responsible</span>
                 </div>
               </div>
@@ -344,7 +322,7 @@ const PrivacyPolicy = () => {
               </h2>
 
               <p>
-                CitySky Cabs will not require customers to share confidential
+                CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) will not require customers to share confidential
                 banking passwords, UPI PINs, ATM PINs, card PINs, or OTPs for
                 ordinary booking coordination. Please keep such information
                 private and use trusted payment channels.
@@ -369,7 +347,7 @@ const PrivacyPolicy = () => {
               <h3>Your Privacy Is Important To Us</h3>
 
               <p>
-                By using the CitySky Cabs website, submitting an enquiry, or
+                By using the CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) website, submitting an enquiry, or
                 requesting a cab service, you acknowledge that you have read
                 and understood this Privacy Policy. This policy may be revised
                 from time to time to reflect changes in our services,
@@ -391,17 +369,17 @@ const PrivacyPolicy = () => {
             <div>
               <span>NEED A CAB?</span>
 
-              <h2>Travel With CitySky Cabs</h2>
+              <h2>Travel With CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs)</h2>
 
               <p>
                 Have questions about your booking or our privacy practices?
-                Contact the CitySky Cabs team for assistance.
+                Contact the CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) team for assistance.
               </p>
             </div>
 
             <div className="cta-buttons">
               <a
-                href="https://wa.me/918459883515?text=Hello%20CitySky%20Cabs%2C%20I%20have%20a%20query."
+                href="https://wa.me/918551829191?text=Hello%20CitySky%20Cabs%2C%20I%20have%20a%20query."
                 target="_blank"
                 rel="noreferrer"
                 className="privacy-whatsapp"
@@ -411,7 +389,7 @@ const PrivacyPolicy = () => {
               </a>
 
               <a
-                href="tel:+918459883515"
+                href="tel:+918551829191"
                 className="privacy-call"
               >
                 <i className="fa fa-phone"></i>

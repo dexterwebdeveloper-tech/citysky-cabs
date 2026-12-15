@@ -99,7 +99,7 @@ const AboutSection = () => {
               >
 
                 <p>
-                  CitySky Cabs provides reliable and convenient cab rental
+                  CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) provides reliable and convenient cab rental
                   services in Pune for local travel, airport transfers,
                   corporate transportation, outstation trips, family tours
                   and group journeys. We help customers choose the right
@@ -117,7 +117,7 @@ const AboutSection = () => {
 
                 <p className="mt-3">
                   From Sedan, Ertiga and Innova to Innova Crysta, Tempo
-                  Traveller, Force Urbania, Mini Bus and Bus, CitySky Cabs
+                  Traveller, Force Urbania, Mini Bus and Bus, CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs)
                   offers multiple vehicle options for comfortable travel
                   from Pune to destinations across Maharashtra and beyond.
                 </p>
@@ -175,7 +175,7 @@ const AboutSection = () => {
                       <p className="mb-0">
                         Book a cab for local, airport, one-way, round-trip,
                         corporate or outstation travel with quick booking
-                        assistance from the CitySky Cabs team.
+                        assistance from the CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) team.
                       </p>
 
                     </div>
@@ -287,7 +287,7 @@ const AboutSection = () => {
                   <div className="sisf-icon">
 
                     <a
-                      href="tel:+919272112191"
+                      href="tel:+918551829191"
                       aria-label="Call CitySky Cabs"
                     >
                       <i className="fa-solid fa-phone-volume"></i>
@@ -305,10 +305,10 @@ const AboutSection = () => {
 
 
                     <a
-                      href="tel:+919272112191 "
+                      href="tel:+918551829191 "
                       className="sis-title sis-comman-title d-block"
                     >
-                      +91 9272112191 
+                      +91 8551829191 
                     </a>
 
 

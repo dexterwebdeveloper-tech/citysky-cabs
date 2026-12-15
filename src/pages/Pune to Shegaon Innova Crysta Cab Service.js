@@ -433,7 +433,7 @@ const productSchema = {
 
 <Helmet>
   <title>
-    Pune to Shegaon Innova Crysta Cab Service | Pune Shegaon AC Crysta for Comfortable Pilgrimage Travel | +91 9272112191 
+    Pune to Shegaon Innova Crysta Cab Service | Pune Shegaon AC Crysta for Comfortable Pilgrimage Travel | +91 8551829191 
   </title>
 
   <meta
@@ -660,14 +660,12 @@ const productSchema = {
                                         
 
                                         <div className="pc-list">
-                                            <a href="tel:+919272112191 " className="pc-call">+91 9272112191 </a>
+                                            <a href="tel:+918551829191 " className="pc-call">+91 8551829191 </a>
                                         </div>
-                                        <div className="pc-list">
-                                            <a href="tel:+918459883515" className="pc-call">+91 8459883515 </a>
-                                        </div>
+                                        
                                         <div className="pc-cta">
                                             <a
-                                                href="https://wa.me/918459883515
+                                                href="https://wa.me/918551829191
 "
                                                 target="_blank"
                                                 rel="noopener noreferrer"
@@ -675,7 +673,7 @@ const productSchema = {
                                             >
                                                 <i className="bi bi-whatsapp"></i> WhatsApp
                                             </a>
-                                            <a href="tel:+918459883515" className="pc-primary">
+                                            <a href="tel:+918551829191" className="pc-primary">
                                                 Call Now
                                             </a>
                                         </div>

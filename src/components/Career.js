@@ -56,7 +56,7 @@ const Career = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const whatsappNumber = "918459883515";
+    const whatsappNumber = "918551829191";
 
     const message = `
 *New Career Application - CitySky Cabs*
@@ -282,8 +282,8 @@ I would like to apply for this opportunity at CitySky Cabs.
                 <div>
                   <span>CAREER HELPLINE</span>
 
-                  <a href="tel:+918459883515">
-                    +91 8459883515
+                  <a href="tel:+918551829191">
+                    +91 8551829191
                   </a>
                 </div>
               </div>

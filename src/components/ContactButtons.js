@@ -17,7 +17,7 @@ const ContactButtons = () => {
     >
       
       <a 
-        href="tel:+919272112191 " 
+        href="tel:+918551829191 " 
         className="call-button" 
         style={{
           backgroundColor: '#C92227', 
@@ -40,7 +40,7 @@ const ContactButtons = () => {
       </a>
 
       <a 
-href="https://wa.me/919272112191?text=Hello%20CitySky%20Cabs%20Team%2C%0A%0AI%20am%20interested%20in%20booking%20an%20Innova%20Crysta.%20Could%20you%20please%20share%20the%20available%20vehicles%2C%20seating%20capacity%2C%20rental%20pricing%2C%20and%20booking%20details%3F%0A%0AThank%20you%21"
+href="https://wa.me/918551829191?text=Hello%20CitySky%20Cabs%20Team%2C%0A%0AI%20am%20interested%20in%20booking%20an%20Innova%20Crysta.%20Could%20you%20please%20share%20the%20available%20vehicles%2C%20seating%20capacity%2C%20rental%20pricing%2C%20and%20booking%20details%3F%0A%0AThank%20you%21"
 
 
 

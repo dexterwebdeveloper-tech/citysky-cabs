@@ -90,7 +90,7 @@ const AboutUs = () => {
                   data-aos-delay="100"
                 >
                   <p>
-                    CitySky Cabs provides reliable and comfortable cab rental
+                    CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) provides reliable and comfortable cab rental
                     services in Pune for local travel, airport transfers,
                     corporate transportation, family trips and outstation
                     journeys. We focus on making every trip convenient,
@@ -229,7 +229,7 @@ const AboutUs = () => {
 
                     <div className="sisf-icon">
                       <a
-                        href="tel:+919272112191 "
+                        href="tel:+918551829191 "
                         aria-label="Call CitySky Cabs"
                       >
                         <i className="fa-solid fa-phone-volume"></i>
@@ -243,17 +243,17 @@ const AboutUs = () => {
                       </span>
 
                       <a
-                        href="tel:+919272112191 "
+                        href="tel:+918551829191 "
                         className="sis-title sis-comman-title d-block"
                       >
-                        +91 9272112191 
+                        +91 8551829191 
                       </a>
 
                       <a
-                        href="tel:+919272112191 "
+                        href="tel:+918551829191 "
                         className="sis-title sis-comman-title d-block"
                       >
-                        +91 9272112191 
+                        +91 8551829191 
                       </a>
 
                     </div>

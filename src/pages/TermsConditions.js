@@ -6,7 +6,7 @@ const termsData = [
     number: "01",
     title: "Booking Confirmation",
     description:
-      "Every CitySky Cabs booking is subject to vehicle and driver availability. A booking will be considered confirmed only after the required travel details are received and our team confirms the requested service. Customers should provide their name, contact number, pickup point, destination, journey date, vehicle requirement, and other relevant details at the time of booking.",
+      "Every CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) booking is subject to vehicle and driver availability. A booking will be considered confirmed only after the required travel details are received and our team confirms the requested service. Customers should provide their name, contact number, pickup point, destination, journey date, vehicle requirement, and other relevant details at the time of booking.",
   },
   {
     number: "02",
@@ -18,7 +18,7 @@ const termsData = [
     number: "03",
     title: "Cab Service Usage",
     description:
-      "CitySky Cabs provides transportation for local travel, airport transfers, outstation journeys, one-way trips, round trips, corporate travel, family transportation, pilgrimage travel, and other approved requirements. The vehicle must only be used for lawful transportation purposes and customers must follow applicable travel and safety regulations.",
+      "CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) provides transportation for local travel, airport transfers, outstation journeys, one-way trips, round trips, corporate travel, family transportation, pilgrimage travel, and other approved requirements. The vehicle must only be used for lawful transportation purposes and customers must follow applicable travel and safety regulations.",
   },
   {
     number: "04",
@@ -30,7 +30,7 @@ const termsData = [
     number: "05",
     title: "Cancellation & Changes",
     description:
-      "Customers should notify CitySky Cabs as early as possible if they need to cancel or modify a confirmed booking. Cancellation or modification charges may apply depending on the vehicle, journey type, travel date, booking conditions, and the time remaining before the scheduled pickup.",
+      "Customers should notify CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) as early as possible if they need to cancel or modify a confirmed booking. Cancellation or modification charges may apply depending on the vehicle, journey type, travel date, booking conditions, and the time remaining before the scheduled pickup.",
   },
   {
     number: "06",
@@ -54,7 +54,7 @@ const termsData = [
     number: "09",
     title: "Vehicle Capacity & Luggage",
     description:
-      "Passengers must remain within the approved seating capacity of the selected vehicle. Luggage should be suitable for the available boot and passenger space. CitySky Cabs may not be able to accommodate excess luggage when it affects passenger safety, seating capacity, or vehicle operation.",
+      "Passengers must remain within the approved seating capacity of the selected vehicle. Luggage should be suitable for the available boot and passenger space. CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) may not be able to accommodate excess luggage when it affects passenger safety, seating capacity, or vehicle operation.",
   },
   {
     number: "10",
@@ -78,19 +78,19 @@ const termsData = [
     number: "13",
     title: "Vehicle Replacement",
     description:
-      "In situations involving vehicle breakdowns, maintenance requirements, availability issues, or other unavoidable circumstances, CitySky Cabs may arrange another vehicle of a similar category where reasonably possible. Vehicle replacement will depend on availability and operational conditions at the time.",
+      "In situations involving vehicle breakdowns, maintenance requirements, availability issues, or other unavoidable circumstances, CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) may arrange another vehicle of a similar category where reasonably possible. Vehicle replacement will depend on availability and operational conditions at the time.",
   },
   {
     number: "14",
     title: "Personal Belongings",
     description:
-      "Passengers are responsible for their mobile phones, wallets, documents, luggage, electronic devices, and other personal belongings. Customers should check the vehicle carefully before leaving. CitySky Cabs should be informed as soon as possible if an item is accidentally left behind.",
+      "Passengers are responsible for their mobile phones, wallets, documents, luggage, electronic devices, and other personal belongings. Customers should check the vehicle carefully before leaving. CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) should be informed as soon as possible if an item is accidentally left behind.",
   },
   {
     number: "15",
     title: "Service Interruptions",
     description:
-      "CitySky Cabs may modify, delay, reschedule, replace, or discontinue a service when required due to severe weather, road restrictions, government orders, vehicle breakdowns, safety concerns, strikes, emergencies, or other circumstances that make the originally planned journey impractical or unsafe.",
+      "CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) may modify, delay, reschedule, replace, or discontinue a service when required due to severe weather, road restrictions, government orders, vehicle breakdowns, safety concerns, strikes, emergencies, or other circumstances that make the originally planned journey impractical or unsafe.",
   },
   {
     number: "16",
@@ -135,31 +135,6 @@ const TermsConditions = () => {
       </div>
     </div>
 
-      {/* Hero */}
-      {/* <section className="terms-hero">
-        <div className="container">
-          <div className="terms-hero-content">
-
-            <span className="terms-label">CITYSKY CABS</span>
-
-            <h1>Terms & Conditions</h1>
-
-            <p>
-              Please review the following terms before booking or using a
-              CitySky Cabs service. These guidelines help maintain a smooth,
-              safe, and transparent travel experience for customers and
-              drivers.
-            </p>
-
-            <div className="terms-badges">
-              <span>Safe Travel</span>
-              <span>Clear Policies</span>
-              <span>Reliable Service</span>
-            </div>
-
-          </div>
-        </div>
-      </section> */}
 
       {/* Intro */}
       <section className="terms-intro">
@@ -178,7 +153,7 @@ const TermsConditions = () => {
                 </h2>
 
                 <p>
-                  CitySky Cabs aims to make every journey comfortable,
+                  CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) aims to make every journey comfortable,
                   organized, and dependable. These Terms & Conditions explain
                   the basic responsibilities of the customer and the service
                   provider when a cab is booked through our team.
@@ -244,7 +219,7 @@ const TermsConditions = () => {
             </span>
 
             <h2>
-              CitySky Cabs <span>Terms of Service</span>
+              CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) <span>Terms of Service</span>
             </h2>
 
             <p>
@@ -352,7 +327,7 @@ const TermsConditions = () => {
                 />
 
                 <div className="image-overlay">
-                  <strong>CitySky Cabs</strong>
+                  <strong>CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs)</strong>
                   <span>Safe • Comfortable • Reliable</span>
                 </div>
 
@@ -415,7 +390,7 @@ const TermsConditions = () => {
                   <div>
                     <i className="fa fa-check"></i>
                     <p>
-                      Inform the CitySky Cabs team promptly about major changes
+                      Inform the CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) team promptly about major changes
                       to your travel plan.
                     </p>
                   </div>
@@ -511,7 +486,7 @@ const TermsConditions = () => {
 
               <p>
                 Any matter or dispute relating to services provided by
-                CitySky Cabs will be handled according to applicable laws and
+                CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) will be handled according to applicable laws and
                 the appropriate local jurisdiction.
               </p>
 
@@ -534,7 +509,7 @@ const TermsConditions = () => {
               <h2>Book Your CitySky Cab</h2>
 
               <p>
-                Contact CitySky Cabs for your next local, airport, or
+                Contact CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) for your next local, airport, or
                 outstation journey.
               </p>
             </div>
@@ -542,7 +517,7 @@ const TermsConditions = () => {
             <div className="terms-buttons">
 
               <a
-                href="https://wa.me/918459883515?text=Hello%20CitySky%20Cabs%2C%20I%20want%20to%20book%20a%20cab."
+                href="https://wa.me/918551829191?text=Hello%20CitySky%20Cabs%2C%20I%20want%20to%20book%20a%20cab."
                 target="_blank"
                 rel="noreferrer"
                 className="terms-whatsapp"
@@ -552,7 +527,7 @@ const TermsConditions = () => {
               </a>
 
               <a
-                href="tel:+918459883515"
+                href="tel:+918551829191"
                 className="terms-call"
               >
                 <i className="fa fa-phone"></i>

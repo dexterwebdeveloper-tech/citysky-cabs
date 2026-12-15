@@ -255,6 +255,21 @@ import Swiftdzireonrentforcorporate from './pages/Swift Dzire on Rent in Pune fo
 import Innovacrystahireforcorporatepcmc from './pages/Innova Crysta Hire for Corporate Events in PCMC';
 import ContactUs from './pages/ContactUs';
 import ContactButtons from './components/ContactButtons';
+import Innovahycrossonrentinpune from './pages/Innova Hycross On Rent in Pune';
+import Innovahycrosscab from './pages/Innova Hycross Cab';
+import Innovahycrosstaxi from './pages/Innova Hycross Taxi';
+import Innovvahycrosstaxiservice from './pages/Innova Hycross Taxi Service';
+import Innovahycrosscabbooking from './pages/Innova Hycross Cab Booking';
+import Innovahycrossonrentpimori from './pages/Innova Hycross on Rent Pimpri Chinchwad';
+import Innovahycrossrentperkminpune from './pages/Innova Hycross Rent Per Km in Pune';
+import Innovahycrossrenatlapiune from './pages/Innova Hycross Rental Pune';
+import Innovahycrossrenatlapuneairport from './pages/Innova Hycross Rental Pune Airport';
+import Innovahycrossforcorporateevents from './pages/Innova Hycross for Corporate Events';
+import Punetomumbaiinnovahycross from './pages/Pune to Mumbai Innova Hycross Cab';
+import Punetooutstationinnova from './pages/Pune to Outstation Innova Hycross Cab';
+import Innovahycrosshireforcorporate from './pages/Innova Hycross Hire for Corporate Pune';
+import Innovahycrosshirepune from './pages/Innova Hycross Hire Pune';
+import Toyotahycrossforrentinpune from './pages/Toyota Hycross for Rent in Pune';
 
 function App() {
   return (
@@ -518,6 +533,23 @@ function App() {
         <Route path="/kia-carens-on-rent-for-corporate-in-pune" element={<Kiacarenceonrent />} />
         <Route path="/swift-dzire-on-rent-in-pune-for-corporate" element={<Swiftdzireonrentforcorporate />} />
         <Route path="/innova-crysta-hire-for-corporate-events-in-pcmc" element={<Innovacrystahireforcorporatepcmc />} />
+      
+      
+      <Route path="/innova-hycross-on-rent-in-pune" element={<Innovahycrossonrentinpune />} />
+<Route path="/innova-hycross-cab" element={<Innovahycrosscab />} />
+<Route path="/innova-hycross-taxi" element={<Innovahycrosstaxi />} />
+<Route path="/innova-hycross-taxi-service" element={<Innovvahycrosstaxiservice />} />
+<Route path="/innova-hycross-cab-booking" element={<Innovahycrosscabbooking />} />
+<Route path="/innova-hycross-on-rent-pimpri-chinchwad" element={<Innovahycrossonrentpimori />} />
+<Route path="/innova-hycross-rent-per-km-in-pune" element={<Innovahycrossrentperkminpune />} />
+<Route path="/innova-hycross-rental-pune" element={<Innovahycrossrenatlapiune />} />
+<Route path="/innova-hycross-rental-pune-airport" element={<Innovahycrossrenatlapuneairport />} />
+<Route path="/innova-hycross-for-corporate-events" element={<Innovahycrossforcorporateevents />} />
+<Route path="/pune-to-mumbai-innova-hycross-cab" element={<Punetomumbaiinnovahycross />} />
+<Route path="/pune-to-outstation-innova-hycross-cab" element={<Punetooutstationinnova />} />
+<Route path="/innova-hycross-hire-for-corporate-pune" element={<Innovahycrosshireforcorporate />} />
+<Route path="/innova-hycross-hire-pune" element={<Innovahycrosshirepune />} />
+<Route path="/toyota-hycross-for-rent-in-pune" element={<Toyotahycrossforrentinpune />} />
       </Routes>
 
 

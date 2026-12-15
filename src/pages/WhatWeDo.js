@@ -99,7 +99,7 @@ const WhatWeDo = () => {
                       <div className="sisf-e-text">
 
                         <p className="text-white">
-                          Choose CitySky Cabs for convenient transportation
+                          Choose CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs) for convenient transportation
                           solutions for Pune local travel, airport transfers,
                           corporate requirements, outstation journeys and
                           family trips.
@@ -204,7 +204,7 @@ const WhatWeDo = () => {
                       <div className="sisf-e-text">
 
                         <p className="mb-0">
-                          CitySky Cabs serves customers across Pune and
+                          CITYSKY VENTURES (OPC) PRIVATE LIMITED (CitySky Cabs)  serves customers across Pune and
                           Pimpri-Chinchwad with convenient pickup options for
                           local journeys, airport transfers, corporate travel
                           and outstation trips.

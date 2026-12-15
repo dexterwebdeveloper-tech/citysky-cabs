@@ -121,7 +121,7 @@ const FAQ = () => {
                 <div className="sisf-icon">
 
                   <a
-                    href="tel:+919272112191 "
+                    href="tel:+918551829191 "
                     aria-label="Call CitySky Cabs"
                   >
                     <i className="fa-solid fa-phone-volume"></i>
@@ -133,18 +133,18 @@ const FAQ = () => {
                 <div className="sisf-sis-e-content">
 
                   <a
-                    href="tel:+919272112191 "
+                    href="tel:+918551829191 "
                     className="sis-title sis-comman-title d-block"
                   >
-                    +91 9272112191 
+                    +91 8551829191 
                   </a>
 
 
                   <a
-                    href="tel:+919272112191"
+                    href="tel:+918551829191"
                     className="sis-title sis-comman-title d-block"
                   >
-                    +91 9272112191
+                    +91 8551829191
                   </a>
 
 

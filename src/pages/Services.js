@@ -1,96 +1,199 @@
 import React from "react";
 import "./Services.css";
 
+// const servicesData = [
+//   {
+//     id: 1,
+//     title: "Pune to Shirdi Innova Crysta",
+//     image: "/images/keyword/10.jpg",
+//     category: "Pilgrimage Cab",
+//     description:
+//       "Travel comfortably from Pune to Shirdi in a premium Innova Crysta with spacious seating, generous luggage space and an experienced chauffeur. Ideal for Sai Baba pilgrimage trips, family journeys and convenient same-day or multi-day travel.",
+//     route: "Pune → Shirdi",
+//     vehicle: "Innova Crysta",
+//   },
+//   {
+//     id: 2,
+//     title: "Innova Crysta on Rent in Pune",
+//     image: "/images/keyword/2.jpg",
+//     category: "Premium Car Rental",
+//     description:
+//       "Rent an Innova Crysta in Pune for corporate travel, family functions, airport transfers, weddings, sightseeing and outstation journeys. Enjoy a premium and spacious vehicle with professional chauffeur service for a comfortable journey.",
+//     route: "Pune Local & Outstation",
+//     vehicle: "Innova Crysta",
+//   },
+//   {
+//     id: 3,
+//     title: "Pune to Matheran Cabs",
+//     image: "/images/keyword/61.jpg",
+//     category: "Hill Station Travel",
+//     description:
+//       "Explore Matheran from Pune with a comfortable private cab service designed for family holidays, weekend getaways and group trips. Enjoy a convenient road journey with flexible pickup options and an experienced driver.",
+//     route: "Pune → Matheran",
+//     vehicle: "Sedan / SUV",
+//   },
+//   {
+//     id: 4,
+//     title: "Pune to Bhimashankar Cab",
+//     image: "/images/keyword/63.jpg",
+//     category: "Temple Travel",
+//     description:
+//       "Plan a peaceful journey from Pune to Bhimashankar with a private cab. The service is suitable for devotees, families and groups visiting the Jyotirlinga temple, with comfortable vehicles and convenient return-trip options.",
+//     route: "Pune → Bhimashankar",
+//     vehicle: "Car / SUV",
+//   },
+//   {
+//     id: 5,
+//     title: "Pune to Nashik Cab Service",
+//     image: "/images/keyword/64.jpg",
+//     category: "Intercity Cab",
+//     description:
+//       "CitySky Cabs offers comfortable Pune to Nashik cab services for business travel, family visits, temple tours and leisure trips. Choose a private vehicle for a convenient and relaxed journey between the two cities.",
+//     route: "Pune → Nashik",
+//     vehicle: "Sedan / SUV",
+//   },
+//   {
+//     id: 6,
+//     title: "Pune to Kolhapur Cab Service",
+//     image: "/images/keyword/65.jpg",
+//     category: "Outstation Cab",
+//     description:
+//       "Travel from Pune to Kolhapur in a private and comfortable cab suitable for families, business travellers, temple visits and personal trips. Well-maintained vehicles and professional drivers make long-distance travel convenient.",
+//     route: "Pune → Kolhapur",
+//     vehicle: "Sedan / SUV",
+//   },
+//   {
+//     id: 7,
+//     title: "Pune to Alibaug Cab",
+//     image: "/images/keyword/66.jpg",
+//     category: "Weekend Getaway",
+//     description:
+//       "Enjoy a comfortable Pune to Alibaug cab journey for beach holidays, family vacations and weekend getaways. Private cab travel gives you flexible pickup, convenient stops and a relaxed journey to the Konkan coast.",
+//     route: "Pune → Alibaug",
+//     vehicle: "Sedan / SUV",
+//   },
+//   {
+//     id: 8,
+//     title: "Pune to Ashtavinayak Cabs",
+//     image: "/images/keyword/69.jpg",
+//     category: "Pilgrimage Tour",
+//     description:
+//       "Travel across the Ashtavinayak temples from Pune with a dedicated cab service for families and pilgrimage groups. Comfortable vehicles and experienced drivers make multi-temple journeys easier to plan and manage.",
+//     route: "Pune → Ashtavinayak",
+//     vehicle: "SUV / Traveller",
+//   },
+//   {
+//     id: 9,
+//     title: "Pune to Pandharpur Cab",
+//     image: "/images/keyword/73.jpg",
+//     category: "Religious Travel",
+//     description:
+//       "Book a private cab from Pune to Pandharpur for temple visits, family pilgrimage trips and religious journeys. Spacious vehicles, comfortable seating and professional chauffeur support make the road journey convenient.",
+//     route: "Pune → Pandharpur",
+//     vehicle: "Sedan / SUV",
+//   },
+// ];
+
+
+
+
+
 const servicesData = [
   {
     id: 1,
-    title: "Pune to Shirdi Innova Crysta",
-    image: "/images/keyword/10.jpg",
-    category: "Pilgrimage Cab",
+    title: "Cab for Hire for Marriage",
+    image: "/images/service/Cab-for-Hire-Marriage.jpg",
+    category: "Wedding Cab Service",
     description:
-      "Travel comfortably from Pune to Shirdi in a premium Innova Crysta with spacious seating, generous luggage space and an experienced chauffeur. Ideal for Sai Baba pilgrimage trips, family journeys and convenient same-day or multi-day travel.",
-    route: "Pune → Shirdi",
-    vehicle: "Innova Crysta",
+      "Make your wedding transportation comfortable and hassle-free with our professional cab hire service. We provide well-maintained vehicles for wedding guests, family members, bride and groom transportation, and special occasions.",
   },
   {
     id: 2,
-    title: "Innova Crysta on Rent in Pune",
-    image: "/images/keyword/2.jpg",
-    category: "Premium Car Rental",
+    title: "Cab Hire for Event",
+    image: "/images/service/Cab-Hire-For-Event.jpg",
+    category: "Event Transportation",
     description:
-      "Rent an Innova Crysta in Pune for corporate travel, family functions, airport transfers, weddings, sightseeing and outstation journeys. Enjoy a premium and spacious vehicle with professional chauffeur service for a comfortable journey.",
-    route: "Pune Local & Outstation",
-    vehicle: "Innova Crysta",
+      "Book reliable cab services for corporate events, private functions, parties, celebrations and special occasions. Enjoy convenient pickup and drop facilities with comfortable vehicles and professional drivers.",
   },
   {
     id: 3,
-    title: "Pune to Matheran Cabs",
-    image: "/images/keyword/61.jpg",
-    category: "Hill Station Travel",
+    title: "Cab Hire for Outstation",
+    image: "/images/service/Cab-Hire-for-Outstation.jpg",
+    category: "Outstation Cab",
     description:
-      "Explore Matheran from Pune with a comfortable private cab service designed for family holidays, weekend getaways and group trips. Enjoy a convenient road journey with flexible pickup options and an experienced driver.",
-    route: "Pune → Matheran",
-    vehicle: "Sedan / SUV",
+      "Travel comfortably from Pune to your preferred destination with our outstation cab service. Choose from a range of vehicles for family trips, business journeys, weekend getaways and long-distance travel.",
   },
   {
     id: 4,
-    title: "Pune to Bhimashankar Cab",
-    image: "/images/keyword/63.jpg",
-    category: "Temple Travel",
+    title: "Cab Hire for Picnic",
+    image: "/images/service/Cab-Hire-for-Picnic.jpg",
+    category: "Picnic Cab Service",
     description:
-      "Plan a peaceful journey from Pune to Bhimashankar with a private cab. The service is suitable for devotees, families and groups visiting the Jyotirlinga temple, with comfortable vehicles and convenient return-trip options.",
-    route: "Pune → Bhimashankar",
-    vehicle: "Car / SUV",
+      "Plan your next picnic or family outing with a comfortable private cab. Enjoy convenient transportation for friends, families and groups with flexible pickup locations and experienced drivers.",
   },
   {
     id: 5,
-    title: "Pune to Nashik Cab Service",
-    image: "/images/keyword/64.jpg",
-    category: "Intercity Cab",
+    title: "Corporate Cab Services",
+    image: "/images/service/Corporate-Cab-Services.jpg",
+    category: "Corporate Transportation",
     description:
-      "CitySky Cabs offers comfortable Pune to Nashik cab services for business travel, family visits, temple tours and leisure trips. Choose a private vehicle for a convenient and relaxed journey between the two cities.",
-    route: "Pune → Nashik",
-    vehicle: "Sedan / SUV",
+      "CitySky Cabs offers professional corporate cab services for businesses, employees, executives and corporate visitors. Enjoy dependable transportation for office transfers, meetings, airport pickups and business travel.",
   },
   {
     id: 6,
-    title: "Pune to Kolhapur Cab Service",
-    image: "/images/keyword/65.jpg",
-    category: "Outstation Cab",
+    title: "Local and Outstation Cabs",
+    image: "/images/service/Local-&-Outstation-Cabs.jpg",
+    category: "Local & Outstation Travel",
     description:
-      "Travel from Pune to Kolhapur in a private and comfortable cab suitable for families, business travellers, temple visits and personal trips. Well-maintained vehicles and professional drivers make long-distance travel convenient.",
-    route: "Pune → Kolhapur",
-    vehicle: "Sedan / SUV",
+      "Book convenient local and outstation taxi services in Pune for daily travel, sightseeing, family trips and business journeys. Choose comfortable vehicles with flexible travel options and professional chauffeurs.",
   },
   {
     id: 7,
-    title: "Pune to Alibaug Cab",
-    image: "/images/keyword/66.jpg",
-    category: "Weekend Getaway",
+    title: "One Way Cab Service",
+    image: "/images/service/One-Way-Cab.jpg",
+    category: "One Way Taxi",
     description:
-      "Enjoy a comfortable Pune to Alibaug cab journey for beach holidays, family vacations and weekend getaways. Private cab travel gives you flexible pickup, convenient stops and a relaxed journey to the Konkan coast.",
-    route: "Pune → Alibaug",
-    vehicle: "Sedan / SUV",
+      "Travel between cities without paying for an unnecessary return journey. Our one-way cab service offers convenient intercity transportation with comfortable vehicles, flexible pickup options and professional drivers.",
   },
   {
     id: 8,
-    title: "Pune to Ashtavinayak Cabs",
-    image: "/images/keyword/69.jpg",
-    category: "Pilgrimage Tour",
+    title: "Pan India Taxi Services",
+    image: "/images/service/Pan-India-Taxi-Services.jpg",
+    category: "All India Cab Service",
     description:
-      "Travel across the Ashtavinayak temples from Pune with a dedicated cab service for families and pilgrimage groups. Comfortable vehicles and experienced drivers make multi-temple journeys easier to plan and manage.",
-    route: "Pune → Ashtavinayak",
-    vehicle: "SUV / Traveller",
+      "Explore destinations across India with convenient private taxi services. Book comfortable cabs for intercity travel, family vacations, business trips, sightseeing and long-distance journeys.",
   },
   {
     id: 9,
-    title: "Pune to Pandharpur Cab",
-    image: "/images/keyword/73.jpg",
-    category: "Religious Travel",
+    title: "Pune Airport Cab Service",
+    image: "/images/service/Pune-Airport-Cab-Service.jpg",
+    category: "Airport Transfer",
     description:
-      "Book a private cab from Pune to Pandharpur for temple visits, family pilgrimage trips and religious journeys. Spacious vehicles, comfortable seating and professional chauffeur support make the road journey convenient.",
-    route: "Pune → Pandharpur",
-    vehicle: "Sedan / SUV",
+      "Enjoy reliable Pune airport pickup and drop services with comfortable vehicles and professional drivers. Book airport transportation for individuals, families, corporate travellers and groups.",
+  },
+  {
+    id: 10,
+    title: "Pune Darshan Cab",
+    image: "/images/service/Pune-Darshan-Cab.jpg",
+    category: "Pune Sightseeing",
+    description:
+      "Explore the popular attractions, historical landmarks, temples and tourist destinations of Pune with our Pune Darshan cab service. Enjoy convenient sightseeing with a private vehicle and experienced driver.",
+  },
+  {
+    id: 11,
+    title: "Pune Mumbai Cab Service",
+    image: "/images/service/Pune-Mumbai-Cab-Service.jpg",
+    category: "Intercity Cab",
+    description:
+      "Travel comfortably between Pune and Mumbai with our private cab service. Ideal for business trips, airport transfers, family visits and personal journeys with convenient pickup and drop facilities.",
+  },
+  {
+    id: 12,
+    title: "Round Trip Cab Service",
+    image: "/images/service/Round-Trip-Cab.jpg",
+    category: "Round Trip Taxi",
+    description:
+      "Book a round-trip cab from Pune for family vacations, business travel, temple visits and weekend getaways. Enjoy convenient return transportation, flexible travel schedules and comfortable vehicles.",
   },
 ];
 

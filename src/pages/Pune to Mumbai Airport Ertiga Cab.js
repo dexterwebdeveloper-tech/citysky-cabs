@@ -544,7 +544,7 @@ rating: 5
                 <div className="container-fluid p-0" >
                     <div className="row container-fluid px-md-2">
                         <div className="col-12 col-md-7 bg-foootr">
-                            <img src='/images/keywords/.jpg' alt='img' className='img-fluid' />
+                            <img src='/images/keywor/.jpg' alt='img' className='img-fluid' />
                             <h3 className="py-1"
                                 style={{
                                     color: '#183765', // Red color for the title 
@@ -713,14 +713,12 @@ rating: 5
                                         
 
                                         <div className="pc-list">
-                                            <a href="tel:+919272112191 " className="pc-call">+91 9272112191 </a>
+                                            <a href="tel:+918551829191 " className="pc-call">+91 8551829191 </a>
                                         </div>
-                                        <div className="pc-list">
-                                            <a href="tel:+918459883515" className="pc-call">+91 8459883515 </a>
-                                        </div>
+                                        
                                         <div className="pc-cta">
                                             <a
-                                                href="https://wa.me/918459883515
+                                                href="https://wa.me/918551829191
 "
                                                 target="_blank"
                                                 rel="noopener noreferrer"
@@ -728,7 +726,7 @@ rating: 5
                                             >
                                                 <i className="bi bi-whatsapp"></i> WhatsApp
                                             </a>
-                                            <a href="tel:+918459883515" className="pc-primary">
+                                            <a href="tel:+918551829191" className="pc-primary">
                                                 Call Now
                                             </a>
                                         </div>

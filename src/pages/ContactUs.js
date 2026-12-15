@@ -31,7 +31,7 @@ const ContactUs = () => {
   const handleWhatsAppSubmit = (e) => {
     e.preventDefault();
 
-    const whatsappNumber = "918459883515";
+    const whatsappNumber = "918551829191";
 
     const whatsappMessage = `Hello Citysky Cabs,
 
@@ -133,7 +133,7 @@ Thank you.`;
                 <div className="citysky-quick-contact">
 
                   <a
-                    href="tel:+919272112191 "
+                    href="tel:+918551829191 "
                     className="citysky-quick-row"
                   >
                     <div className="citysky-quick-icon">
@@ -142,29 +142,14 @@ Thank you.`;
 
                     <div>
                       <small>Call Us</small>
-                      <strong>+91 9272112191</strong>
+                      <strong>+91 8551829191</strong>
                     </div>
 
                     <i className="fa-solid fa-arrow-right citysky-arrow"></i>
                   </a>
 
 
-                  {/* PHONE 2 */}
-                  <a
-                    href="tel:+918459883515"
-                    className="citysky-quick-row"
-                  >
-                    <div className="citysky-quick-icon">
-                      <i className="fa-solid fa-mobile-screen-button"></i>
-                    </div>
-
-                    <div>
-                      <small>Alternate Number</small>
-                      <strong>+91 8459883515</strong>
-                    </div>
-
-                    <i className="fa-solid fa-arrow-right citysky-arrow"></i>
-                  </a>
+                
 
 
                   {/* EMAIL */}
@@ -488,13 +473,11 @@ Thank you.`;
 
                   <span>CALL FOR BOOKING</span>
 
-                  <a href="tel:+919272112191 ">
-                    +91 9272112191 
+                  <a href="tel:+918551829191 ">
+                    +91 8551829191 
                   </a>
 
-                  <a href="tel:+918459883515">
-                    +91 8459883515
-                  </a>
+                 
 
                 </div>
 
@@ -539,7 +522,7 @@ Thank you.`;
                 <div>
 
                   <span>OUR OFFICE</span>
-
+<h6 className="text-white">CITYSKY VENTURES (OPC) PRIVATE LIMITED</h6>
                   <p>
                     Office No. 307, 3rd Floor, 52, Sinhgad Rd,
                     Wadgaon Budruk, Narhe, Pune,
@@ -587,7 +570,7 @@ Thank you.`;
 
 
             <a
-              href="tel:+919272112191"
+              href="tel:+918551829191"
               className="citysky-location-call"
             >
               <i className="fa-solid fa-phone"></i>

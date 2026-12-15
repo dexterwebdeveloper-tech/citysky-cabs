@@ -35,16 +35,12 @@ const Header = () => {
                 <ul className='anchor d-md-flex align-items-center'>
 
                   <li className='px-md-5 fw-bold'>
-                    <a className='text-white' href="tel:+918554819191">
-                      <i className="fas fa-phone-volume text-white"></i> +91 8554819191
+                    <a className='text-white' href="tel:+918551829191">
+                      <i className="fas fa-phone-volume text-white"></i> +91 8551829191
                     </a>
                   </li>
 
-                  <li className='px-md-5 fw-bold'>
-                    <a className='text-white' href="tel:+918459883515">
-                      <i className="fas fa-phone-volume text-white"></i> +91 8459883515
-                    </a>
-                  </li>
+                 
                     
 
                   <li className='px-md-5'>
