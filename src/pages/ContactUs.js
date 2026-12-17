@@ -583,16 +583,10 @@ Thank you.`;
           {/* MAP */}
           <div className="citysky-map">
 
-            <iframe
-              src="https://www.google.com/maps?q=Office+No+307+52+Sinhgad+Road+Wadgaon+Budruk+Narhe+Pune+411041&output=embed"
-              width="100%"
-              height="420"
-              style={{ border: 0 }}
-              allowFullScreen
-              loading="lazy"
-              referrerPolicy="strict-origin-when-cross-origin"
-              title="Citysky Cabs Pune Office Location"
-            ></iframe>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d368193.4421363862!2d73.39731875000001!3d18.827410949999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c152c682c74bb5%3A0xbdddb0b62138a492!2sCitySky%20Cab!5e1!3m2!1sen!2sin!4v1797430507647!5m2!1sen!2sin" width="100%" height="420"  allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+          
 
 
             <div className="citysky-map-label">
